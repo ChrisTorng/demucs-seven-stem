@@ -1,5 +1,9 @@
 # demucs-seven-stem
 
+![Project preview](docs/project-preview.webp)
+
+Actual sample-aligned sum and residual verification using synthetic signals, not model inference.
+
 Separate a mix into six Demucs `htdemucs_6s` stems plus a residual. Each pass processes the previous residual and accumulates corresponding stems. The accumulated stems plus final residual reconstruct the input in the same sample domain.
 
 ## Install
